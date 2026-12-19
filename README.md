@@ -15,12 +15,11 @@
 3. 🔗 **[Train Set Shown with Augmentation (Google Drive)](https://drive.google.com/file/d/1YsGxEeyVwwJddSuWjNuszNKriQfrKc-Q/view?usp=sharing)**  
    → Used to demonstrate offline data augmentation logic.
 
-**The processed datasets are shared privately for academic/reproducibility purposes. Original datasets are referenced below and remain subject to their respective licenses**
+**The processed datasets are shared privately for academic/reproducibility purposes. Original datasets are referenced below (in the dataset construction section) and remain subject to their respective licenses**
 > ⚠️ **Important:**  
 > The ipynb file was created originally in **Google Colab** free version, so to reproduce this in **Google Colab**, upload all 3 `.zip` files **directly to your google drive which is connected to your colab account , they should be on "My Drive"** directly, **not inside folders**, and do not rename them. This ensures the code paths work correctly.
 
 If you're only interested in running the models, **you can skip the data preprocessing "First part" in the notebook and in that case you will no longer need raw datasets provided in the 2nd and 3rd links, just use the 1st link the "Final Dataset Used For CNN model".**
-**- The external picture each model was tested on: (Google Drive)]https://drive.google.com/file/d/1wqNgeDesLmwQt9mX98hfQHjvyLYdmFaU/view?usp=sharing**
 
 ---
 
